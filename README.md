@@ -65,6 +65,16 @@ fight for the Sunken Crown.
 Deterministic campaigns via `?seed=`; screenshot staging via
 `?shot=cover|nova|campaign|boss`.
 
+## Screenshots
+
+| Mid-battle flank, forecast up | Ember Nova targeting |
+|---|---|
+| ![Cover: a flanking strike on the Ember Terraces](screenshots/1-cover.jpg) | ![Ember Nova 3x3 blast in the Palm Ambush](screenshots/2-nova.jpg) |
+
+| Boon choice between battles | Final battle vs Queen Vexalia |
+|---|---|
+| ![Victory boon cards](screenshots/3-campaign.jpg) | ![The Sunken Crown final battle](screenshots/4-boss.jpg) |
+
 ## Balance, verified headlessly
 
 `node tools/simulate.mjs` plays the same AI on both sides across 300
